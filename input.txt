@@ -1,5 +1,8 @@
-int sum = a + b;
-float average = sum / 2.0;
-// Calculate average
-if (average > 50)
+int marks = 85;
+float percentage = marks / 100.0;
+
+if (percentage >= 0.5) {
     printf("Pass");
+}
+
+// Check student result

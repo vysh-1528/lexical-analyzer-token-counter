@@ -1,0 +1,37 @@
+TOKEN TYPE
+--------------------------------
+int Keyword
+marks Identifier
+= Operator
+85 Constant
+; Separator
+float Keyword
+percentage Identifier
+= Operator
+marks Identifier
+/ Operator
+100.0 Constant
+; Separator
+if Keyword
+( Separator
+percentage Identifier
+>= Operator
+0.5 Constant
+) Separator
+{ Separator
+printf Identifier
+( Separator
+"Pass" String Literal
+) Separator
+; Separator
+} Separator
+// Check student result Comment
+--------------------------------
+Token Count
+Keywords : 3
+Identifiers : 5
+Operators : 4
+Constants : 3
+String Literals : 1
+Separators : 10
+Comments : 1
